@@ -1,0 +1,13 @@
+pandas
+numpy
+seaborn
+matplotlib
+plotly
+folium
+streamlit-folium
+scikit-learn
+streamlit
+Pillow
+requests
+langchain-community
+ollama
